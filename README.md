@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi everyone, I'm EmeraldTabby65 💻
 
-<!--
-**EmeraldTabby65/EmeraldTabby65** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer · Swedish, Portuguese & a bit of Korean
 
-Here are some ideas to get you started:
+I'm a DevOps engineer. Ctrl+C, Ctrl+V enthusiast. Writing from Casablanca.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+
+- 🧪 Exploring CSS
+- 📍 Around Casablanca
+- 📚 Learning Bash and R
+
+## When I'm not coding
+
+- Loves calligraphy
+- Always up for a good book recommendation
+
+## A few things about me
+
+- 🗣️ Speaks Korean, Bulgarian & a bit of Slovak
+- 🔭 Currently building a local-first app
+
+## Curious about
+
+- testing
+- databases
+- testing
+
+_Thanks for reading — feel free to look around._
